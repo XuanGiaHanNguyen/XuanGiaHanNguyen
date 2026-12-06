@@ -1,4 +1,4 @@
-<h1 align="left">Hey there, I'm Han(nah) <img src="https://camo.githubusercontent.com/d1ea2b36ec5ce6acaa5affc02204d96dedaf7e0acbd83cea6cb1024c3f5a5ded/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f56674344417a634b767352364f4d307557672f67697068792e676966" height="60"/></h1>
+<h1 align="left">Hey there, I'm Han(nah) <img src="https://raw.githubusercontent.com/beescuit/MidiCat/master/bongo.svg" height="54" alt="Bongo Cat"/></h1>
 
 <p align="left">Comp Sci + Math Student at the University of South Florida, building software that brings good to people. I've worked on ML tools at a cancer center, a nutrition platform with a hospital, and fullstack for healthcare and edu-tech startups. Lately I've been into real-time systems and making apps that hold up at scale - still exploring the world around me. Outside of code, I &lt;3 cats.</p>
 <picture>
@@ -85,78 +85,6 @@ ServiceNow · West Palm Beach Summit<br/>
 <li>Won <b>Most Innovative Approach</b> for a ticket router with <b>50/50</b> correct routes</li>
 <li>Ranked team queues + dashboard flagging <b>32</b> SLA breaches</li>
 </ul>
-<br/>
-</td>
-</tr>
-</table>
-
-<p>
-<img src="https://www.google.com/s2/favicons?domain=adobe.com&sz=128" height="32" align="absmiddle" alt="Adobe"/>&nbsp; <b>Campus Ambassador</b> · Adobe · Aug 2026 – Present
-</p>
-
-<p>
-<img src="https://www.google.com/s2/favicons?domain=rewritingthecode.org&sz=128" height="32" align="absmiddle" alt="Rewriting the Code"/>&nbsp; <b>Active Member</b> · Rewriting the Code · May 2025 – Present
-</p>
-
-## Featured Projects
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<br/>
-<a href="https://github.com/XuanGiaHanNguyen/Cadenly">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=XuanGiaHanNguyen&repo=XuanGiaHanNguyen/Cadenly&show_owner=true&card_width=500&description_lines_count=2&theme=tokyonight&hide_border=true&border_radius=10" width="100%" alt="Cadenly"/>
-</a>
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Llama%203.1-0467DF?style=flat-square&logo=meta&logoColor=white"/>
-</p>
-<p align="center">Turns a meeting recording into conflict-free calendar tasks, fully offline.<br/>DP scheduling · live updates in <b>~34ms</b></p>
-<br/>
-</td>
-<td width="50%" align="center" valign="top">
-<br/>
-<a href="https://github.com/XuanGiaHanNguyen/ProcessEngine">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=XuanGiaHanNguyen&repo=XuanGiaHanNguyen/ProcessEngine&show_owner=true&card_width=500&description_lines_count=2&theme=tokyonight&hide_border=true&border_radius=10" width="100%" alt="ProcessEngine"/>
-</a>
-<p>
-<img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-</p>
-<p align="center">Factory-building game backed by a C++ production optimizer.<br/><b>8</b> solvers side by side · <a href="https://processengine.onrender.com">Live demo</a></p>
-<br/>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<br/>
-<a href="https://github.com/XuanGiaHanNguyen/Parkcore-Frontend">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=XuanGiaHanNguyen&repo=XuanGiaHanNguyen/Parkcore-Frontend&show_owner=true&card_width=500&description_lines_count=2&theme=tokyonight&hide_border=true&border_radius=10" width="100%" alt="ParkCore"/>
-</a>
-<p>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
-</p>
-<p align="center">Real-time parking lot simulator drawn at <b>60fps</b>.<br/><b>144</b> stalls · <b>50ms</b> engine ticks · <a href="https://parkcore-frontend.onrender.com">Live demo</a></p>
-<br/>
-</td>
-<td width="50%" align="center" valign="top">
-<br/>
-<a href="https://github.com/ttrang87/toast-tutor">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=XuanGiaHanNguyen&repo=ttrang87/toast-tutor&show_owner=true&card_width=500&description_lines_count=2&theme=tokyonight&hide_border=true&border_radius=10" width="100%" alt="ToastTutor"/>
-</a>
-<p>
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
-</p>
-<p align="center">Tutoring platform connecting K–12 students with peer tutors.<br/>Led a <b>4-person</b> team · Redis sped up tutor search <b>80%</b></p>
 <br/>
 </td>
 </tr>
