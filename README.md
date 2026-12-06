@@ -17,12 +17,6 @@ Moffitt Cancer Center<br/>
 <sub>Aug 2025 – Present · Tampa, FL</sub>
 <br clear="left"/>
 <br/>
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="26"/>
-<img src="https://img.shields.io/badge/LLMs-412991?style=flat-square" height="26"/>
-<img src="https://img.shields.io/badge/SLURM-2C3E50?style=flat-square" height="26"/>
-<img src="https://img.shields.io/badge/NVIDIA%20H100-76B900?style=flat-square&logo=nvidia&logoColor=white" height="26"/>
-</p>
 <ul>
 <li>LLM eval pipeline: <b>5 models</b>, <b>10+ benchmarks</b>, <b>96%</b> of published results reproduced</li>
 <li>Validated pooling for <b>10,771 patients</b> across 4 modalities (<b>92%</b> match)</li>
@@ -36,12 +30,6 @@ ERA Lab · Tampa General Hospital<br/>
 <sub>Feb 2026 – Present · Tampa, FL</sub>
 <br clear="left"/>
 <br/>
-<p>
-<img src="https://img.shields.io/badge/RAG%20%2B%20LLM-412991?style=flat-square" height="26"/>
-<img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" height="26"/>
-<img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" height="26"/>
-<img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" height="26"/>
-</p>
 <ul>
 <li>Food-as-medicine recommender: <b>1,100+</b> recipes for <b>63</b> clinical conditions</li>
 <li>WebSocket streaming across <b>11</b> endpoints; <b>87%</b> test coverage</li>
@@ -57,12 +45,6 @@ Guardiene AI · EdTech<br/>
 <sub>Aug 2025 – Feb 2026 · Tampa, FL</sub>
 <br clear="left"/>
 <br/>
-<p>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" height="26"/>
-<img src="https://img.shields.io/badge/IndexedDB-4A4A4A?style=flat-square" height="26"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" height="26"/>
-<img src="https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white" height="26"/>
-</p>
 <ul>
 <li>AI platform protecting kids from online predators</li>
 <li><b>Sub-second</b> alerts via 3-layer caching; <b>95+</b> Lighthouse scores</li>
@@ -76,11 +58,6 @@ ServiceNow · West Palm Beach Summit<br/>
 <sub>Aug 2026 · West Palm Beach, FL</sub>
 <br clear="left"/>
 <br/>
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="26"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" height="26"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" height="26"/>
-</p>
 <ul>
 <li>Won <b>Most Innovative Approach</b> for a ticket router with <b>50/50</b> correct routes</li>
 <li>Ranked team queues + dashboard flagging <b>32</b> SLA breaches</li>
