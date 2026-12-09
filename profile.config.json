@@ -13,7 +13,20 @@
   "cat": false,
   "cards": "pinned",
   "pinnedCount": 4,
-  "cardOverrides": {},
+  "cardOverrides": {
+    "ttrang87/toast-tutor": {
+      "description": "Matches students with tutors by subject and schedule, with booking and Stripe payments."
+    },
+    "XuanGiaHanNguyen/Cadenly": {
+      "description": "Turns meeting recordings into conflict-free calendar tasks, fully offline."
+    },
+    "XuanGiaHanNguyen/Parkcore-Frontend": {
+      "description": "Real-time parking lot simulator: a 144-stall lot streamed over WebSocket and drawn at 60fps."
+    },
+    "XuanGiaHanNguyen/ProcessEngine": {
+      "description": "Toy factory game on a C++20 production optimizer where 8 solvers race to schedule the day."
+    }
+  },
   "more": [],
   "stackGroups": [
     {
