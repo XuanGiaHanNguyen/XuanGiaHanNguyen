@@ -111,15 +111,15 @@
   "links": [
     {
       "label": "portfolio",
-      "url": "https://example.com"
+      "url": "https://my-profolio-vert.vercel.app/"
     },
     {
       "label": "linkedin",
-      "url": "https://linkedin.com/in/REPLACE-ME"
+      "url": "https://www.linkedin.com/in/nxgiahan/"
     },
     {
       "label": "email",
-      "url": "mailto:REPLACE-ME@example.com"
+      "url": "mailto:hannahnguyeenn@gmail.com"
     }
   ]
 }
