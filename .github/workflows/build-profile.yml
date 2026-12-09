@@ -20,13 +20,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # The contribution snake, in the same orange scale as the rest.
+      # The contribution snake, in a gray scale.
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-light.svg?palette=github-light&color_snake=#24292f&color_dots=#ebedf0,#ffd8b5,#fb8f44,#e16f24,#953800
-            dist/snake-dark.svg?palette=github-dark&color_snake=#e6edf3&color_dots=#161b22,#5a2a0b,#9b4215,#db6d28,#ffa657
+            dist/snake-light.svg?palette=github-light&color_snake=#24292f&color_dots=#ebedf0,#d0d7de,#afb8c1,#8c959f,#57606a
+            dist/snake-dark.svg?palette=github-dark&color_snake=#e6edf3&color_dots=#161b22,#30363d,#484f58,#6e7681,#8b949e
 
       - uses: actions/setup-node@v4
         with:

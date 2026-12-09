@@ -313,7 +313,7 @@ function header(t, accent, days) {
 }
 
 // ---------------- shared card chrome (same look as the project cards) ----------------
-// Orange ramp, strongest first. Used for language bars and the snake.
+// Orange ramp, strongest first. Used for language bars.
 const RAMP = {
   dark: ["#ffa657", "#f0883e", "#db6d28", "#bd561d", "#9b4215", "#762d0a"],
   light: ["#953800", "#bc4c00", "#e16f24", "#fb8f44", "#ffa657", "#ffc680"],
