@@ -194,8 +194,8 @@ function wrap(text, max, lines) {
   return out;
 }
 
-// Rendered width of the name in the monospace font (~0.6em per glyph, minus the -1.5px letter-spacing).
-const nameWidth = (str, size) => str.length * (size * 0.6 - 1.5 * size / 62);
+// Rendered width of the name in the monospace font (~0.6em per glyph, minus the -5px letter-spacing).
+const nameWidth = (str, size) => str.length * (size * 0.6 - 5 * size / 62);
 
 // ---------------- header ----------------
 function header(t, accent, days) {
@@ -301,7 +301,7 @@ function header(t, accent, days) {
     `<text class="mono fade" x="${W - 20}" y="${ty - 8}" font-size="12" fill="${activeToday ? accent : t.muted}" text-anchor="end" style="animation-delay:.6s">${activeToday ? "● shipping today" : "weekly activity"}</text>` +
     `<line x1="0" y1="${ty}" x2="${W}" y2="${ty}" stroke="${t.line}"/>` +
     `<g class="up" style="animation-delay:.2s"><text class="mono" x="40" y="${ty + 40}" font-size="15" fill="${accent}">~/${esc(cfg.user)} $ whoami</text>` +
-    `<text class="sans" x="38" y="${ty + 102}" font-size="62" font-weight="700" letter-spacing="-1.5" fill="${t.text}"${cfg.nameGif ? ` textLength="${nameWidth(cfg.name, 62).toFixed(0)}" lengthAdjust="spacingAndGlyphs"` : ""}>${esc(cfg.name)}</text></g>` +
+    `<text class="sans" x="38" y="${ty + 102}" font-size="62" font-weight="700" letter-spacing="-5" fill="${t.text}"${cfg.nameGif ? ` textLength="${nameWidth(cfg.name, 62).toFixed(0)}" lengthAdjust="spacingAndGlyphs"` : ""}>${esc(cfg.name)}</text></g>` +
     `<g transform="translate(${W - 40 - statusW},${ty + 26})"><g class="up" style="animation-delay:.5s"><rect width="${statusW}" height="30" rx="15" fill="${t.panel}" stroke="${t.line}"/>` +
     `<circle class="pulse" cx="17" cy="15" r="4.5" fill="${accent}"/><text class="mono" x="30" y="19.5" font-size="12.5" fill="${t.text}">${esc(cfg.status)}</text></g></g>` +
     `<g class="up" style="animation-delay:.35s"><text class="sans" x="40" y="${ty + 146}" font-size="23" fill="${t.text}">${esc(cfg.headline)}</text>` +
