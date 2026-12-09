@@ -120,8 +120,8 @@ const THEMES = {
   dark: { bg: "#0d1117", panel: "#161b22", line: "#30363d", text: "#e6edf3", muted: "#8b949e", ink: "#c9d1d9", faint: "#30363d" },
   light: { bg: "#ffffff", panel: "#f6f8fa", line: "#d0d7de", text: "#1f2328", muted: "#656d76", ink: "#24292f", faint: "#d0d7de" },
 };
-const SANS = `-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif`;
 const MONO = `ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace`;
+const SANS = MONO; // one uniform monospace font everywhere
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 const CSS = `<style>
@@ -194,9 +194,8 @@ function wrap(text, max, lines) {
   return out;
 }
 
-// Approximate rendered width of bold sans text (Arial/Helvetica metrics), for placing things after it.
-const BOLD_W = [278,333,474,556,556,889,722,238,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,333,333,584,584,584,611,975,722,722,722,722,667,611,778,722,278,556,722,611,833,722,778,667,778,722,667,611,722,667,944,667,667,611,333,278,333,584,556,333,556,611,556,611,556,333,611,611,278,278,556,278,889,611,611,611,611,389,556,333,611,556,778,556,556,500,389,280,389,584];
-const nameWidth = (str, size) => [...str].reduce((a, ch) => a + (BOLD_W[ch.charCodeAt(0) - 32] ?? 600), 0) * size / 1000 - str.length * 1.5 * size / 62;
+// Rendered width of the name in the monospace font (~0.6em per glyph, minus the -1.5px letter-spacing).
+const nameWidth = (str, size) => str.length * (size * 0.6 - 1.5 * size / 62);
 
 // ---------------- header ----------------
 function header(t, accent, days) {
@@ -358,7 +357,7 @@ function stats(t, accent, days, repos, ramp) {
 
 // ---------------- project card ----------------
 function card(t, accent, c, d, delay) {
-  const W = 600, H = 440, cell = 7, cols = Math.floor((W - 24) / cell), rows = 22, x0 = 12, y0 = 96;
+  const W = 600, H = 372, cell = 7, cols = Math.floor((W - 24) / cell), rows = 22, x0 = 12, y0 = 96;
   const counts = new Map();
   for (const k of d.dates) counts.set(k, (counts.get(k) || 0) + 1);
   const ks = [...counts.keys()].sort();
@@ -390,7 +389,7 @@ function card(t, accent, c, d, delay) {
     field +
     `<line x1="0" y1="${chartBottom + 14}" x2="${W}" y2="${chartBottom + 14}" stroke="${t.line}"/>` +
     `<g class="up" style="animation-delay:${(delay + 0.3).toFixed(2)}s">` +
-    desc.map((l, i) => `<text class="sans" x="20" y="${chartBottom + 50 + i * 28}" font-size="20" fill="${t.text}">${esc(l)}</text>`).join("") + `</g>` +
+    desc.map((l, i) => `<text class="sans" x="20" y="${chartBottom + 44 + i * 25}" font-size="17" fill="${t.text}">${esc(l)}</text>`).join("") + `</g>` +
     `<text class="mono" x="20" y="${H - 20}" font-size="14" fill="${t.muted}">${esc(c.language || "")}</text>` +
     `<text class="mono" x="${W - 20}" y="${H - 20}" font-size="14" fill="${t.muted}" text-anchor="end">${esc(meta)}</text></svg>`;
 }
