@@ -1,0 +1,125 @@
+{
+  "user": "XuanGiaHanNguyen",
+  "name": "Han(nah) Nguyen",
+  "since": "2023-01-01",
+  "headline": "Comp Sci + Math @ University of South Florida",
+  "tagline": "building software that brings good to people. also, i <3 cats.",
+  "status": "into real-time systems lately",
+  "accent": {
+    "dark": "#f0883e",
+    "light": "#bc4c00"
+  },
+  "nameGif": "./bogocat-small.gif",
+  "cat": false,
+  "cards": "pinned",
+  "pinnedCount": 4,
+  "cardOverrides": {},
+  "more": [
+    {
+      "name": "edu-tech",
+      "description": "Fullstack for an edu-tech startup (private).",
+      "language": "React",
+      "meta": "private"
+    }
+  ],
+  "stackGroups": [
+    {
+      "label": "languages",
+      "items": [
+        [
+          "Python",
+          "python"
+        ],
+        [
+          "TypeScript",
+          "typescript"
+        ],
+        [
+          "JavaScript",
+          "javascript"
+        ],
+        [
+          "Java",
+          "openjdk"
+        ],
+        [
+          "SQL",
+          "postgresql"
+        ]
+      ]
+    },
+    {
+      "label": "ml",
+      "items": [
+        [
+          "PyTorch",
+          "pytorch"
+        ],
+        [
+          "scikit-learn",
+          "scikitlearn"
+        ],
+        [
+          "pandas",
+          "pandas"
+        ]
+      ]
+    },
+    {
+      "label": "web",
+      "items": [
+        [
+          "React",
+          "react"
+        ],
+        [
+          "Next.js",
+          "nextdotjs"
+        ],
+        [
+          "Node.js",
+          "nodedotjs"
+        ],
+        [
+          "Tailwind",
+          "tailwindcss"
+        ]
+      ]
+    },
+    {
+      "label": "infra",
+      "items": [
+        [
+          "Docker",
+          "docker"
+        ],
+        [
+          "PostgreSQL",
+          "postgresql"
+        ],
+        [
+          "Redis",
+          "redis"
+        ],
+        [
+          "GitHub Actions",
+          "githubactions"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "portfolio",
+      "url": "https://example.com"
+    },
+    {
+      "label": "linkedin",
+      "url": "https://linkedin.com/in/REPLACE-ME"
+    },
+    {
+      "label": "email",
+      "url": "mailto:REPLACE-ME@example.com"
+    }
+  ]
+}
