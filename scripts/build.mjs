@@ -291,9 +291,7 @@ function header(t, accent, days) {
     try {
       const b64 = readFileSync(join(ROOT, cfg.nameGif)).toString("base64");
       const gx = Math.round(38 + nameWidth(cfg.name, 62) + 20), gh = 72, gw = 96, gy = ty0 + 102 - gh + 8;
-      gifSvg = `<defs><clipPath id="gifclip"><rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" rx="12"/></clipPath></defs>` +
-        `<g class="up" style="animation-delay:.45s"><image href="data:image/gif;base64,${b64}" x="${gx}" y="${gy}" width="${gw}" height="${gh}" preserveAspectRatio="xMidYMid slice" clip-path="url(#gifclip)"/>` +
-        `<rect x="${gx + 0.5}" y="${gy + 0.5}" width="${gw - 1}" height="${gh - 1}" rx="12" fill="none" stroke="${t.line}"/></g>`;
+      gifSvg = `<g class="up" style="animation-delay:.45s"><image href="data:image/gif;base64,${b64}" x="${gx}" y="${gy}" width="${gw}" height="${gh}" preserveAspectRatio="xMidYMid meet"/></g>`;
     } catch (e) { console.warn("! couldn't read nameGif:", e.message); }
   }
   const ty = ty0, statusW = Math.round(cfg.status.length * 7.4 + 38);
