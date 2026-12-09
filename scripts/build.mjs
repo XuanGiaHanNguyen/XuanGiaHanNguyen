@@ -195,8 +195,8 @@ function wrap(text, max, lines) {
 }
 
 // Rendered width of the name in the monospace font (~0.6em per glyph, minus the -5px letter-spacing).
-// Spaces are drawn as a half-width gap (nameGap) instead of a full monospace cell.
-const nameGap = (size) => Math.round(size * 0.3);
+// Spaces are drawn as a narrow gap (nameGap) instead of a full monospace cell.
+const nameGap = (size) => Math.round(size * 0.18);
 const nameWidth = (str, size) => str.replace(/ /g, "").length * (size * 0.6 - 5 * size / 62) + (str.split(" ").length - 1) * nameGap(size);
 const nameSpans = (str, size) => str.split(" ").map((w, i) => (i ? `<tspan dx="${nameGap(size)}">${esc(w)}</tspan>` : esc(w))).join("");
 
