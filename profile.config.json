@@ -37,20 +37,89 @@
           "python"
         ],
         [
-          "TypeScript",
-          "typescript"
+          "Go",
+          "go"
         ],
         [
           "JavaScript",
           "javascript"
         ],
         [
+          "TypeScript",
+          "typescript"
+        ],
+        [
           "Java",
           "openjdk"
         ],
         [
+          "C++",
+          "cplusplus"
+        ],
+        [
+          "C",
+          "c"
+        ],
+        [
+          "Swift",
+          "swift"
+        ],
+        [
+          "R",
+          "r"
+        ],
+        [
           "SQL",
           "postgresql"
+        ],
+        [
+          "HTML",
+          "html5"
+        ],
+        [
+          "CSS",
+          "css3"
+        ]
+      ]
+    },
+    {
+      "label": "frameworks",
+      "items": [
+        [
+          "React",
+          "react"
+        ],
+        [
+          "Next.js",
+          "nextdotjs"
+        ],
+        [
+          "Node.js",
+          "nodedotjs"
+        ],
+        [
+          "Express.js",
+          "express"
+        ],
+        [
+          "Django",
+          "django"
+        ],
+        [
+          "FastAPI",
+          "fastapi"
+        ],
+        [
+          "Spring Boot",
+          "springboot"
+        ],
+        [
+          "Tailwind CSS",
+          "tailwindcss"
+        ],
+        [
+          "R Shiny",
+          "rstudioide"
         ]
       ]
     },
@@ -72,32 +141,64 @@
       ]
     },
     {
-      "label": "web",
+      "label": "tools",
       "items": [
         [
-          "React",
-          "react"
+          "Git",
+          "git"
         ],
         [
-          "Next.js",
-          "nextdotjs"
+          "GitHub",
+          "github"
         ],
         [
-          "Node.js",
-          "nodedotjs"
+          "GitHub Actions",
+          "githubactions"
         ],
         [
-          "Tailwind",
-          "tailwindcss"
+          "Docker",
+          "docker"
+        ],
+        [
+          "Jest",
+          "jest"
+        ],
+        [
+          "Lighthouse",
+          "lighthouse"
+        ],
+        [
+          "Postman",
+          "postman"
+        ],
+        [
+          "Clerk",
+          "clerk"
+        ],
+        [
+          "Stripe",
+          "stripe"
         ]
       ]
     },
     {
-      "label": "infra",
+      "label": "cloud & db",
       "items": [
         [
-          "Docker",
-          "docker"
+          "AWS",
+          "amazonwebservices"
+        ],
+        [
+          "Supabase",
+          "supabase"
+        ],
+        [
+          "Firebase",
+          "firebase"
+        ],
+        [
+          "MongoDB",
+          "mongodb"
         ],
         [
           "PostgreSQL",
@@ -106,10 +207,6 @@
         [
           "Redis",
           "redis"
-        ],
-        [
-          "GitHub Actions",
-          "githubactions"
         ]
       ]
     }
