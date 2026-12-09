@@ -14,14 +14,7 @@
   "cards": "pinned",
   "pinnedCount": 4,
   "cardOverrides": {},
-  "more": [
-    {
-      "name": "edu-tech",
-      "description": "Fullstack for an edu-tech startup (private).",
-      "language": "React",
-      "meta": "private"
-    }
-  ],
+  "more": [],
   "stackGroups": [
     {
       "label": "languages",

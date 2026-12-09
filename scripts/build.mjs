@@ -313,7 +313,7 @@ function header(t, accent, days) {
 }
 
 // ---------------- shared card chrome (same look as the project cards) ----------------
-// Orange ramp, strongest first. Used for language bars, stack icons and the snake.
+// Orange ramp, strongest first. Used for language bars and the snake.
 const RAMP = {
   dark: ["#ffa657", "#f0883e", "#db6d28", "#bd561d", "#9b4215", "#762d0a"],
   light: ["#953800", "#bc4c00", "#e16f24", "#fb8f44", "#ffa657", "#ffc680"],
@@ -437,7 +437,7 @@ function stack(t, accent, ic, ramp) {
   const W = 1200, X0 = 170, CH = 38, GAP = 10, IC = 17;
   let y = 76, body = "", n = 0;
   cfg.stackGroups.forEach((g, gi) => {
-    const tone = ramp[Math.min(gi, ramp.length - 1)];
+    const tone = t.muted;
     if (gi) body += `<line x1="20" y1="${y - 8}" x2="${W - 20}" y2="${y - 8}" stroke="${t.line}" stroke-dasharray="1 5"/>`;
     body += `<circle cx="24" cy="${y + 19}" r="3.5" fill="${tone}"/><text class="mono" x="36" y="${y + 24}" font-size="14" fill="${t.muted}">${esc(g.label)}</text>`;
     let x = X0;
