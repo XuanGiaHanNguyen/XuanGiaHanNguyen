@@ -3,8 +3,6 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg?v=fbbe24cff0"><img src="./profile/stats-dark.svg?v=b195fcafff" width="100%" alt="GitHub stats and top languages"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./profile/snake-light.svg?v=3e05a21f14"><img src="./profile/snake-dark.svg?v=7d0da44ed7" width="100%" alt="A snake eating my GitHub contribution graph"></picture>
-
 <a href="https://github.com/ttrang87/toast-tutor"><picture><source media="(prefers-color-scheme: light)" srcset="./profile/card-1-light.svg?v=f773b01277"><img src="./profile/card-1-dark.svg?v=3093fa523b" width="50%" alt="toast-tutor: "></picture></a><a href="https://github.com/XuanGiaHanNguyen/Cadenly"><picture><source media="(prefers-color-scheme: light)" srcset="./profile/card-2-light.svg?v=993e1b86d6"><img src="./profile/card-2-dark.svg?v=8dafb4646b" width="50%" alt="Cadenly: "></picture></a>
 <a href="https://github.com/XuanGiaHanNguyen/Parkcore-Frontend"><picture><source media="(prefers-color-scheme: light)" srcset="./profile/card-3-light.svg?v=1f63a83947"><img src="./profile/card-3-dark.svg?v=bd219ac667" width="50%" alt="Parkcore-Frontend: "></picture></a><a href="https://github.com/XuanGiaHanNguyen/ProcessEngine"><picture><source media="(prefers-color-scheme: light)" srcset="./profile/card-4-light.svg?v=314a1dc079"><img src="./profile/card-4-dark.svg?v=95a4a45e5e" width="50%" alt="ProcessEngine: "></picture></a>
 
