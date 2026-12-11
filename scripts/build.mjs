@@ -313,10 +313,10 @@ function header(t, accent, days) {
 }
 
 // ---------------- shared card chrome (same look as the project cards) ----------------
-// Orange ramp, strongest first. Used for language bars.
+// Green ramp, strongest first. Used for language bars.
 const RAMP = {
-  dark: ["#ffa657", "#f0883e", "#db6d28", "#bd561d", "#9b4215", "#762d0a"],
-  light: ["#953800", "#bc4c00", "#e16f24", "#fb8f44", "#ffa657", "#ffc680"],
+  dark: ["#56d364", "#3fb950", "#2ea043", "#238636", "#196c2e", "#0f5323"],
+  light: ["#044f1e", "#116329", "#1a7f37", "#2da44e", "#4ac26b", "#6fdd8b"],
 };
 function cardHead(W, t, accent, title, right) {
   return `<path d="M1 11a10 10 0 0 1 10-10h${W - 22}a10 10 0 0 1 10 10v45H1z" fill="${t.panel}"/><line x1="0" y1="56" x2="${W}" y2="56" stroke="${t.line}"/>` +
@@ -343,7 +343,7 @@ function stats(t, accent, days, repos, ramp) {
     `<text class="mono" x="${i * cw + 24}" y="${NY + 78}" font-size="13" fill="${t.muted}">${label}</text></g>`).join("");
   out += `<line x1="0" y1="${NY + 96}" x2="${W}" y2="${NY + 96}" stroke="${t.line}"/>`;
 
-  // languages as halftone bars, one row each, in the orange ramp
+  // languages as halftone bars, one row each, in the green ramp
   const LY = NY + 96, cell = 7, x0 = 190, maxCols = Math.floor((W - x0 - 90) / cell), RH = 40;
   out += `<text class="mono" x="20" y="${LY + 30}" font-size="13" fill="${t.muted}">top languages · by bytes across your repos</text>`;
   top.forEach(([name, v], i) => {
@@ -494,7 +494,7 @@ const [ic, days, repos, ...cardData] = await Promise.all([
 ]);
 
 for (const [mode, t] of Object.entries(THEMES)) {
-  const a = (cfg.accent && cfg.accent[mode]) || "#f0883e";
+  const a = (cfg.accent && cfg.accent[mode]) || "#3fb950";
   emit(`header-${mode}.svg`, header(t, a, days));
   emit(`stats-${mode}.svg`, stats(t, a, days, repos, RAMP[mode]));
   cfg.cards.forEach((c, i) => emit(`card-${i + 1}-${mode}.svg`, card(t, a, c, cardData[i], 0.5 + i * 0.15)));

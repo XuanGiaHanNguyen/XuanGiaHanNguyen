@@ -6,8 +6,8 @@
   "tagline": "building software that brings good to people. also, i <3 cats.",
   "status": "into real-time systems lately",
   "accent": {
-    "dark": "#f0883e",
-    "light": "#bc4c00"
+    "dark": "#3fb950",
+    "light": "#1a7f37"
   },
   "nameGif": "./bogocat-small.gif",
   "cat": false,
